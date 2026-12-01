@@ -6,7 +6,7 @@
 class Thegn < Formula
   desc "Terminal-native git-worktree IDE that is its own terminal multiplexer"
   homepage "https://github.com/blakeashleyjr/thegn"
-  version "0.1.0-alpha.153"
+  version "0.1.0-alpha.154"
   license any_of: ["MIT", "Apache-2.0"]
 
   depends_on :macos
@@ -14,8 +14,8 @@ class Thegn < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/blakeashleyjr/thegn/releases/download/v0.1.0-alpha.153/thegn-v0.1.0-alpha.153-aarch64-apple-darwin.tar.gz"
-      sha256 "c164dea3066a46129e3570c6065dce25d3a4466b995f7a9826a4f1c2bc1b2432"
+      url "https://github.com/blakeashleyjr/thegn/releases/download/v0.1.0-alpha.154/thegn-v0.1.0-alpha.154-aarch64-apple-darwin.tar.gz"
+      sha256 "bd477bd49e6cf766511d9d4d620b68cb86a74bad6d128781482fd0eb61fbb430"
     end
   end
 
